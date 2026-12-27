@@ -8,646 +8,6 @@ const TRENDING_DATA = {
   },
   "history": [
     {
-      "date": "2026-10-03",
-      "overall": [
-        {
-          "name": "The Old King's Crown",
-          "score": 1468,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": 0,
-          "bgg": "https://boardgamegeek.com/boardgame/357873/the-old-kings-crown",
-          "img": "https://cf.geekdo-images.com/q3Qp4L-rU3VOW6fMAFUJnQ__square200/img/L9f5yQQkCRDRPUQQBuKrzE6we2k=/200x200/filters:strip_icc()/pic8937255.jpg"
-        },
-        {
-          "name": "Monopoly",
-          "score": 380,
-          "mentions": 3,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": 1,
-          "bgg": "https://boardgamegeek.com/boardgame/1406/monopoly",
-          "img": "https://cf.geekdo-images.com/9nGoBZ0MRbi6rdH47sj2Qg__square200/img/BNj2Bd-rM9bqjZH5QobvNrJD3Vg=/200x200/filters:strip_icc()/pic5786795.jpg"
-        },
-        {
-          "name": "Catan",
-          "score": 349,
-          "mentions": 2,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": -1,
-          "bgg": "https://boardgamegeek.com/boardgame/13/catan",
-          "img": "https://cf.geekdo-images.com/0XODRpReiZBFUffEcqT5-Q__square200/img/0YXkSunQYJYfi_YHi0k0mvFBrxM=/200x200/filters:strip_icc()/pic9156909.png"
-        },
-        {
-          "name": "The Lord of the Rings: Duel for Middle-earth",
-          "score": 241,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": 0,
-          "bgg": "https://boardgamegeek.com/boardgame/421006/the-lord-of-the-rings-duel-for-middle-earth",
-          "img": "https://cf.geekdo-images.com/EybxJlUc9rz7F7HVFLqsdw__square200/img/M2uZQ7htP8r19LLDOiPs3699mho=/200x200/filters:strip_icc()/pic8378939.jpg"
-        },
-        {
-          "name": "Unstoppable",
-          "score": 182,
-          "mentions": 3,
-          "sources": [
-            "r/boardgames",
-            "r/soloboardgaming"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/420498/unstoppable",
-          "img": "https://cf.geekdo-images.com/JlY4u_H5nr8bs05XQWVoGw__square200/img/SVQKC7H9D4UMiuFar6FWtc0jSps=/200x200/filters:strip_icc()/pic8185930.png"
-        },
-        {
-          "name": "Snakes and Ladders",
-          "score": 174,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/5432/chutes-and-ladders",
-          "img": "https://cf.geekdo-images.com/5V8_ghnJpj0X93ypXch1mQ__square200/img/9gMZUXTZDSrVFg2vew8OxS6M9io=/200x200/filters:strip_icc()/pic8203150.jpg"
-        },
-        {
-          "name": "Scout",
-          "score": 143,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/291453/scout",
-          "img": "https://cf.geekdo-images.com/cf0xxkevbwTGF3VUZymKjg__square200/img/3jIzGF5j35H1tgjDPqPiMtrGrS4=/200x200/filters:strip_icc()/pic6398727.png"
-        },
-        {
-          "name": "Meadow",
-          "score": 103,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": 1,
-          "bgg": "https://boardgamegeek.com/boardgame/314491/meadow",
-          "img": "https://cf.geekdo-images.com/9r3qdPijtgoIN24PxFU2gw__square200/img/3SSpHyZYqgDvewkA2SnJ44W4ghs=/200x200/filters:strip_icc()/pic5894745.jpg"
-        },
-        {
-          "name": "A Feast for Odin",
-          "score": 90,
-          "mentions": 2,
-          "sources": [
-            "r/boardgames",
-            "r/soloboardgaming"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/177736/a-feast-for-odin",
-          "img": "https://cf.geekdo-images.com/s9oGMCo1fcfV4Dk3EnqLZw__square200/img/CvC5j5CzbWjq2HXchnnwZODJowQ=/200x200/filters:strip_icc()/pic3146943.png"
-        },
-        {
-          "name": "Arkham Horror: The Card Game",
-          "score": 77,
-          "mentions": 3,
-          "sources": [
-            "r/soloboardgaming",
-            "r/boardgamescirclejerk"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game",
-          "img": "https://cf.geekdo-images.com/B5F5ulz0UivNgrI9Ky0euA__square200/img/rCOvTBoMid0V821bCAJuY_gLLfc=/200x200/filters:strip_icc()/pic3122349.jpg"
-        },
-        {
-          "name": "Cascadia",
-          "score": 76,
-          "mentions": 1,
-          "sources": [
-            "r/soloboardgaming"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/295947/cascadia",
-          "img": "https://cf.geekdo-images.com/MjeJZfulbsM1DSV3DrGJYA__square200/img/ClDVJ5N-pZlzIkxQBCufbfFXChI=/200x200/filters:strip_icc()/pic5100691.jpg"
-        },
-        {
-          "name": "Coup",
-          "score": 54,
-          "mentions": 2,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": 1,
-          "bgg": "https://boardgamegeek.com/boardgame/131357/coup",
-          "img": "https://cf.geekdo-images.com/MWhSY_GOe2-bmlQ2rntSVg__square200/img/jCjVvmeZ0qGRVa7NVfPOa4x5zM8=/200x200/filters:strip_icc()/pic2016054.jpg"
-        },
-        {
-          "name": "Nucleum",
-          "score": 54,
-          "mentions": 1,
-          "sources": [
-            "r/soloboardgaming"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/396790/nucleum",
-          "img": "https://cf.geekdo-images.com/fIVUaMvbfy6GCOgfxt7xaw__square200/img/JHcGhkf1rmIDR6hR1vl4xGaoZLQ=/200x200/filters:strip_icc()/pic7647168.jpg"
-        },
-        {
-          "name": "Blighted Reach",
-          "score": 44,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/363757/arcs-the-blighted-reach-expansion",
-          "img": "https://cf.geekdo-images.com/oYYhihuGrebXvGWOMzhapw__square200/img/nwdKaJGnuHH4OvVUc1rh8KDZ62o=/200x200/filters:strip_icc()/pic8145540.png"
-        },
-        {
-          "name": "Final Girl",
-          "score": 44,
-          "mentions": 1,
-          "sources": [
-            "r/soloboardgaming"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/277659/final-girl",
-          "img": "https://cf.geekdo-images.com/TUtzY-F7gKTIKm9y8e1AQw__square200/img/ElsynU1BFxm4xjLFXLp-KtJnQXw=/200x200/filters:strip_icc()/pic6520382.jpg"
-        }
-      ],
-      "solo": [
-        {
-          "name": "Unstoppable",
-          "score": 182,
-          "mentions": 3,
-          "sources": [
-            "r/boardgames",
-            "r/soloboardgaming"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/420498/unstoppable",
-          "img": "https://cf.geekdo-images.com/JlY4u_H5nr8bs05XQWVoGw__square200/img/SVQKC7H9D4UMiuFar6FWtc0jSps=/200x200/filters:strip_icc()/pic8185930.png"
-        },
-        {
-          "name": "A Feast for Odin",
-          "score": 90,
-          "mentions": 2,
-          "sources": [
-            "r/boardgames",
-            "r/soloboardgaming"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/177736/a-feast-for-odin",
-          "img": "https://cf.geekdo-images.com/s9oGMCo1fcfV4Dk3EnqLZw__square200/img/CvC5j5CzbWjq2HXchnnwZODJowQ=/200x200/filters:strip_icc()/pic3146943.png"
-        },
-        {
-          "name": "Arkham Horror: The Card Game",
-          "score": 77,
-          "mentions": 3,
-          "sources": [
-            "r/soloboardgaming",
-            "r/boardgamescirclejerk"
-          ],
-          "change": 5,
-          "bgg": "https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game",
-          "img": "https://cf.geekdo-images.com/B5F5ulz0UivNgrI9Ky0euA__square200/img/rCOvTBoMid0V821bCAJuY_gLLfc=/200x200/filters:strip_icc()/pic3122349.jpg"
-        },
-        {
-          "name": "Cascadia",
-          "score": 76,
-          "mentions": 1,
-          "sources": [
-            "r/soloboardgaming"
-          ],
-          "change": 2,
-          "bgg": "https://boardgamegeek.com/boardgame/295947/cascadia",
-          "img": "https://cf.geekdo-images.com/MjeJZfulbsM1DSV3DrGJYA__square200/img/ClDVJ5N-pZlzIkxQBCufbfFXChI=/200x200/filters:strip_icc()/pic5100691.jpg"
-        },
-        {
-          "name": "Nucleum",
-          "score": 54,
-          "mentions": 1,
-          "sources": [
-            "r/soloboardgaming"
-          ],
-          "change": 2,
-          "bgg": "https://boardgamegeek.com/boardgame/396790/nucleum",
-          "img": "https://cf.geekdo-images.com/fIVUaMvbfy6GCOgfxt7xaw__square200/img/JHcGhkf1rmIDR6hR1vl4xGaoZLQ=/200x200/filters:strip_icc()/pic7647168.jpg"
-        },
-        {
-          "name": "Final Girl",
-          "score": 44,
-          "mentions": 1,
-          "sources": [
-            "r/soloboardgaming"
-          ],
-          "change": 3,
-          "bgg": "https://boardgamegeek.com/boardgame/277659/final-girl",
-          "img": "https://cf.geekdo-images.com/TUtzY-F7gKTIKm9y8e1AQw__square200/img/ElsynU1BFxm4xjLFXLp-KtJnQXw=/200x200/filters:strip_icc()/pic6520382.jpg"
-        },
-        {
-          "name": "The Walking Dead: Surrounded",
-          "score": 44,
-          "mentions": 1,
-          "sources": [
-            "r/soloboardgaming"
-          ],
-          "change": 3,
-          "bgg": "https://boardgamegeek.com/boardgame/406591/the-walking-dead-surrounded",
-          "img": "https://cf.geekdo-images.com/9ted7SUq2xFzU9Dt74iLZw__square200/img/eowsvukliVB55mJZEpz323xAJ9A=/200x200/filters:strip_icc()/pic8168205.png"
-        },
-        {
-          "name": "Witchcraft!",
-          "score": 44,
-          "mentions": 1,
-          "sources": [
-            "r/soloboardgaming"
-          ],
-          "change": 3,
-          "bgg": "https://boardgamegeek.com/boardgame/383499/witchcraft",
-          "img": "https://cf.geekdo-images.com/sfgo3BXIx9lE_OP1sOnzwA__square200/img/B7NOUZ5_PAQs0IMDOHOhidbUXh0=/200x200/filters:strip_icc()/pic7442805.jpg"
-        },
-        {
-          "name": "Imperium: Horizons",
-          "score": 42,
-          "mentions": 2,
-          "sources": [
-            "r/soloboardgaming"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/367518/imperium-horizons",
-          "img": "https://cf.geekdo-images.com/RonhJsZOe0QOj-fzkgEf0g__square200/img/gleA0U_kJqahQb5omm6nIfW0SdA=/200x200/filters:strip_icc()/pic6993187.jpg"
-        },
-        {
-          "name": "Marvel Champions: The Card Game",
-          "score": 38,
-          "mentions": 3,
-          "sources": [
-            "r/boardgames",
-            "r/soloboardgaming",
-            "r/boardgamescirclejerk"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/285774/marvel-champions-the-card-game",
-          "img": "https://cf.geekdo-images.com/kRvUgYiaOq07kC67ZK5UoQ__square200/img/dELqF3Nu63hBEDyV_WbyvsIVAr0=/200x200/filters:strip_icc()/pic4900321.jpg"
-        },
-        {
-          "name": "Expeditions",
-          "score": 35,
-          "mentions": 1,
-          "sources": [
-            "r/soloboardgaming"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/379078/expeditions",
-          "img": "https://cf.geekdo-images.com/9eBww9iAi472T2goijVqwQ__square200/img/nOmTdo-kfEdnkJlXMtWh4BjcB_M=/200x200/filters:strip_icc()/pic7320023.jpg"
-        },
-        {
-          "name": "The Lord of the Rings: The Card Game",
-          "score": 33,
-          "mentions": 2,
-          "sources": [
-            "r/soloboardgaming",
-            "r/boardgamescirclejerk"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/77423/the-lord-of-the-rings-the-card-game",
-          "img": "https://cf.geekdo-images.com/ZmXi5BbtoWl58ZnKcUy1vw__square200/img/7k5mccEAwx3RsfaqpaLGILjUL2s=/200x200/filters:strip_icc()/pic906495.jpg"
-        },
-        {
-          "name": "Day at the Dog Park",
-          "score": 32,
-          "mentions": 1,
-          "sources": [
-            "r/soloboardgaming"
-          ],
-          "change": null,
-          "bgg": null,
-          "img": null
-        },
-        {
-          "name": "Revenant",
-          "score": 27,
-          "mentions": 1,
-          "sources": [
-            "r/soloboardgaming"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/428099/revenant",
-          "img": "https://cf.geekdo-images.com/3jI41d32ExxZua8WiP_Zhg__square200/img/V0WzEyLASozGApw4K2g68PbmEn8=/200x200/filters:strip_icc()/pic8426405.jpg"
-        },
-        {
-          "name": "Spirit Island",
-          "score": 23,
-          "mentions": 2,
-          "sources": [
-            "r/soloboardgaming"
-          ],
-          "change": -2,
-          "bgg": "https://boardgamegeek.com/boardgame/162886/spirit-island",
-          "img": "https://cf.geekdo-images.com/kjCm4ZvPjIZxS-mYgSPy1g__square200/img/MSwBm5TdhKshhkC8UVeXi8_izTA=/200x200/filters:strip_icc()/pic7013651.jpg"
-        }
-      ],
-      "party": [
-        {
-          "name": "Coup",
-          "score": 54,
-          "mentions": 2,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": 1,
-          "bgg": "https://boardgamegeek.com/boardgame/131357/coup",
-          "img": "https://cf.geekdo-images.com/MWhSY_GOe2-bmlQ2rntSVg__square200/img/jCjVvmeZ0qGRVa7NVfPOa4x5zM8=/200x200/filters:strip_icc()/pic2016054.jpg"
-        },
-        {
-          "name": "Uno",
-          "score": 31,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/2223/uno",
-          "img": "https://cf.geekdo-images.com/-DHiHBBSnvaLu0Do8CIykQ__square200/img/JzrvZyZuYBdC4EIEy-gPJEJ2Lk0=/200x200/filters:strip_icc()/pic8204165.jpg"
-        },
-        {
-          "name": "Bang!",
-          "score": 5,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/3955/bang",
-          "img": "https://cf.geekdo-images.com/_04xA-d-rfygm0c49HE4vA__square200/img/C4SHYLyeDPdilHK1yv1gx6635Rk=/200x200/filters:strip_icc()/pic1170986.jpg"
-        },
-        {
-          "name": "Exploding Kittens",
-          "score": 3,
-          "mentions": 1,
-          "sources": [
-            "r/boardgamescirclejerk"
-          ],
-          "change": -3,
-          "bgg": "https://boardgamegeek.com/boardgame/172225/exploding-kittens",
-          "img": "https://cf.geekdo-images.com/N8bL53-pRU7zaXDTrEaYrw__square200/img/t8FLFsxuthr79x87K4evHO-G2OU=/200x200/filters:strip_icc()/pic2691976.png"
-        },
-        {
-          "name": "Blood on the Clocktower",
-          "score": 0,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": -2,
-          "bgg": "https://boardgamegeek.com/boardgame/240980/blood-on-the-clocktower",
-          "img": "https://cf.geekdo-images.com/HINb2nkFn5IiZxAlzQIs4g__square200/img/FdLq8zXvSnNWo6jw9FusW2s-JJw=/200x200/filters:strip_icc()/pic7009391.jpg"
-        },
-        {
-          "name": "Codenames",
-          "score": 0,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": -1,
-          "bgg": "https://boardgamegeek.com/boardgame/178900/codenames",
-          "img": "https://cf.geekdo-images.com/nC6ifPCDnAItwoKSKXVrnw__square200/img/ZUa-6Wb_m1KmtkAb6MxmcVN6Y50=/200x200/filters:strip_icc()/pic8907965.jpg"
-        },
-        {
-          "name": "Dixit",
-          "score": 0,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": -1,
-          "bgg": "https://boardgamegeek.com/boardgame/39856/dixit",
-          "img": "https://cf.geekdo-images.com/J0PlHArkZDJ57H-brXW2Fw__square200/img/ktQHsr6NDb8LY0wEf2iqwGJ9JzQ=/200x200/filters:strip_icc()/pic6738336.jpg"
-        },
-        {
-          "name": "Secret Hitler",
-          "score": 0,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/188834/secret-hitler",
-          "img": "https://cf.geekdo-images.com/rAQ3hIXoH6xDcj41v9iqCg__square200/img/vLTZqn4iEucYM9Wifcln834wogA=/200x200/filters:strip_icc()/pic5164305.jpg"
-        },
-        {
-          "name": "The Resistance: Avalon",
-          "score": 0,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/128882/the-resistance-avalon",
-          "img": "https://cf.geekdo-images.com/LPa6rsGcv8S0-OeNjCOAEQ__square200/img/E6EKPkVz2KrmRZVgwCHFYeZXzJU=/200x200/filters:strip_icc()/pic1398895.jpg"
-        },
-        {
-          "name": "One Night Ultimate Werewolf",
-          "score": 0,
-          "mentions": 1,
-          "sources": [
-            "r/boardgames"
-          ],
-          "change": null,
-          "bgg": "https://boardgamegeek.com/boardgame/147949/one-night-ultimate-werewolf",
-          "img": "https://cf.geekdo-images.com/rqLju4uaZq-G9z4g91aPPQ__square200/img/gcxm2MYb_zK0f2OiKdw5vz-k86s=/200x200/filters:strip_icc()/pic8783294.png"
-        }
-      ],
-      "crowdfunding": [
-        {
-          "name": "Game Changer: Home Edition",
-          "backers": 49211,
-          "pct": null,
-          "platform": "Gamefound",
-          "ends": null,
-          "url": "https://gamefound.com/en/projects/warrenjames/game-changer-home-edition",
-          "bgg": "https://boardgamegeek.com/boardgame/470036/game-changer-home-edition",
-          "img": "https://cf.geekdo-images.com/CpPlsOmC_Bgab-hynOsUnA__square200/img/EteAZk_0yAdNgqz0NxoaORAtbNA=/200x200/filters:strip_icc()/pic9567811.jpg"
-        },
-        {
-          "name": "8 Dragons",
-          "backers": 6196,
-          "pct": null,
-          "platform": "Gamefound",
-          "ends": null,
-          "url": "https://gamefound.com/en/projects/wonderbow-games/8-dragons",
-          "bgg": "https://boardgamegeek.com/boardgame/454438/8-dragons",
-          "img": "https://cf.geekdo-images.com/R5iIG_-VyhoDw2kYX-lVdA__square200/img/kvCz8Y_R52_forX5N3Kj4zgpqsQ=/200x200/filters:strip_icc()/pic9108005.jpg"
-        },
-        {
-          "name": "Heroes of Might and Magic III: Factory, Bulwark & Forge Expansions",
-          "backers": 5329,
-          "pct": 2067,
-          "platform": "Gamefound",
-          "ends": "2026-10-12",
-          "url": "https://gamefound.com/en/projects/archon-studio/heroes-of-might-and-magic-iii-the-board-game-factory-bulwark-forge-expansions",
-          "bgg": "https://boardgamegeek.com/boardgame/423894/heroes-of-might-and-magic-iii-the-board-game-stron",
-          "img": "https://cf.geekdo-images.com/UxmixqZtPMwY0Clz6CZRXQ__square200/img/hg0YQD5_9rflnq6dGq1ALR6CMu0=/200x200/filters:strip_icc()/pic8436934.jpg"
-        },
-        {
-          "name": "Personal Demons",
-          "backers": 3248,
-          "pct": 2784,
-          "platform": "Kickstarter",
-          "ends": "2026-10-15",
-          "url": "https://www.kickstarter.com/projects/tettix/personal-demons",
-          "bgg": "https://boardgamegeek.com/boardgame/448409/personal-demons",
-          "img": "https://cf.geekdo-images.com/XdPLKH7yIP-j2wC056lHDg__square200/img/qdqV0OaUk-yvTtCngVqmo_VT5cA=/200x200/filters:strip_icc()/pic9326949.png"
-        },
-        {
-          "name": "Gang Wars (+ Scarface 1920 Reprint)",
-          "backers": 2802,
-          "pct": 858,
-          "platform": "Gamefound",
-          "ends": "2026-10-15",
-          "url": "https://gamefound.com/en/projects/redzen/gang-wars",
-          "bgg": "https://boardgamegeek.com/boardgame/469941/gang-wars",
-          "img": "https://cf.geekdo-images.com/rwOIKeX0hDRGkyNElqYgWQ__square200/img/XHcBS0tYRJJbBsqaJphGBhO0ee0=/200x200/filters:strip_icc()/pic9560449.jpg"
-        },
-        {
-          "name": "Doomensions Returns",
-          "backers": 1228,
-          "pct": 669,
-          "platform": "Kickstarter",
-          "ends": "2026-10-22",
-          "url": "https://www.kickstarter.com/projects/mysteriouspackage/doomensions-returns",
-          "bgg": null,
-          "img": null
-        },
-        {
-          "name": "Electrify",
-          "backers": 1169,
-          "pct": 771,
-          "platform": "Kickstarter",
-          "ends": "2026-10-17",
-          "url": "https://www.kickstarter.com/projects/alderac/electrify-by-aeg",
-          "bgg": "https://boardgamegeek.com/boardgame/462761/electrify",
-          "img": "https://cf.geekdo-images.com/EHVdeuQOTa3772k3V8Ojcg__square200/img/xjFdZktzyELnq3UZWygRqrv6hPk=/200x200/filters:strip_icc()/pic9666286.jpg"
-        },
-        {
-          "name": "Believe in me! (please)",
-          "backers": 1158,
-          "pct": 478,
-          "platform": "Gamefound",
-          "ends": null,
-          "url": "https://gamefound.com/en/projects/wyrmgold/believe-in-me-please",
-          "bgg": null,
-          "img": null
-        },
-        {
-          "name": "Dice Commandos: Infestation",
-          "backers": 1150,
-          "pct": 1024,
-          "platform": "Gamefound",
-          "ends": "2026-10-03",
-          "url": "https://gamefound.com/en/projects/gabe-barrett/dice-commandos-2",
-          "bgg": "https://boardgamegeek.com/boardgame/478713/dice-commandos-infestation",
-          "img": "https://cf.geekdo-images.com/1IqRBrborgeLs5DGtFX2eQ__square200/img/Ee1taIU7uHXsOm48IgpBwrndgAk=/200x200/filters:strip_icc()/pic9801283.png"
-        },
-        {
-          "name": "Bookwyrm",
-          "backers": 1145,
-          "pct": 369,
-          "platform": "Kickstarter",
-          "ends": "2026-10-15",
-          "url": "https://www.kickstarter.com/projects/swordandrosepress/bookwyrm",
-          "bgg": "https://boardgamegeek.com/boardgame/470217/bookwyrm",
-          "img": "https://cf.geekdo-images.com/WOJEV3EGORG9hdC7Olr-1Q__square200/img/SciexcVUV3qauBU2F3gQ2v55xB0=/200x200/filters:strip_icc()/pic9566532.jpg"
-        },
-        {
-          "name": "Ancient Empires",
-          "backers": 1136,
-          "pct": 1204,
-          "platform": "Gamefound",
-          "ends": null,
-          "url": "https://gamefound.com/en/projects/archona-games/small-ancient-empires",
-          "bgg": "https://boardgamegeek.com/boardgame/453804/ancient-empires",
-          "img": "https://cf.geekdo-images.com/MF_JADENNOCe3M_iKkrLJQ__square200/img/rcE13QuC1IrldZ5UUczTyiJnmmk=/200x200/filters:strip_icc()/pic9099829.jpg"
-        },
-        {
-          "name": "Gudnak: Reprint & Guilds of Zarruhk Expansion",
-          "backers": 1105,
-          "pct": 596,
-          "platform": "Gamefound",
-          "ends": "2026-10-13",
-          "url": "https://gamefound.com/en/projects/chaotic-great/gudnak-the-guilds-of-zarrukh-expansion",
-          "bgg": null,
-          "img": null
-        },
-        {
-          "name": "Exceed Skytear",
-          "backers": 853,
-          "pct": 848,
-          "platform": "Gamefound",
-          "ends": "2026-10-08",
-          "url": "https://gamefound.com/en/projects/skytear/exceed-skytear",
-          "bgg": "https://boardgamegeek.com/boardgame/475800/exceed-skytear",
-          "img": "https://cf.geekdo-images.com/xIgNCtHkxidKXtCaYguRkw__square200/img/A4N1RAOCGiTMLPZLfSTP8Dkz1Oo=/200x200/filters:strip_icc()/pic9818529.png"
-        },
-        {
-          "name": "Dale of Merchants: 10-year Anniversary",
-          "backers": 826,
-          "pct": 218,
-          "platform": "Gamefound",
-          "ends": "2026-10-13",
-          "url": "https://gamefound.com/en/projects/snowdale/dale-of-merchants-10-year-anniversary",
-          "bgg": "https://boardgamegeek.com/boardgame/480089/dale-of-merchants-1-the-extraordinary-guild",
-          "img": "https://cf.geekdo-images.com/XzLOcMpRyPaBcRoSGgPsKw__square200/img/LIWGnpMEfQcXjsqLwbWt4_BU8g0=/200x200/filters:strip_icc()/pic9822084.png"
-        },
-        {
-          "name": "City of the Great Machine: The Story Unfolds",
-          "backers": 727,
-          "pct": 806,
-          "platform": "Kickstarter",
-          "ends": "2026-10-16",
-          "url": "https://www.kickstarter.com/projects/crowdgames/city-of-the-great-machine-the-story-unfolds",
-          "bgg": "https://boardgamegeek.com/boardgame/473553/city-of-the-great-machine-the-story-unfolds",
-          "img": "https://cf.geekdo-images.com/XOL17sS2Src6llELBpjdBA__square200/img/XHRR6q4rTOHDXwL5WfrfKFlb5Z0=/200x200/filters:strip_icc()/pic9669622.jpg"
-        },
-        {
-          "name": "Phantom Epoch: Last Chance + Localization",
-          "backers": 559,
-          "pct": null,
-          "platform": "Gamefound",
-          "ends": null,
-          "url": "https://gamefound.com/en/projects/doteira-games/phantom-epoch-last-chance--localization",
-          "bgg": "https://boardgamegeek.com/boardgame/467113/phantom-epoch-exiles-of-volan",
-          "img": "https://cf.geekdo-images.com/BLy3p-zYcCxZ5x7zL4ALhw__square200/img/JQA7OL7G3O3C8Rwg4yYc6Hcmg-k=/200x200/filters:strip_icc()/pic9476972.png"
-        },
-        {
-          "name": "Super Lucha!",
-          "backers": 551,
-          "pct": null,
-          "platform": "Gamefound",
-          "ends": "2026-10-04",
-          "url": "https://gamefound.com/en/projects/steve-resk/super-lucha",
-          "bgg": null,
-          "img": null
-        },
-        {
-          "name": "Assault Red Horizon 41: Revised Edition",
-          "backers": 480,
-          "pct": 481,
-          "platform": "Gamefound",
-          "ends": null,
-          "url": "https://gamefound.com/en/projects/sound-of-drums-gmbh/assault-red-horizon-41-rev-edition",
-          "bgg": "https://boardgamegeek.com/boardgame/454667/assault-red-horizon-41-revised-edition",
-          "img": "https://cf.geekdo-images.com/00OVNFz2Sie1JEwTRdCuTw__square200/img/91JvoEzYID-fvq_URCjrXQnA-b8=/200x200/filters:strip_icc()/pic9147285.jpg"
-        }
-      ]
-    },
-    {
       "date": "2026-10-04",
       "overall": [
         {
@@ -21891,6 +21251,610 @@ const TRENDING_DATA = {
           "change": null,
           "bgg": "https://boardgamegeek.com/boardgame/375651/thats-not-a-hat",
           "img": "https://cf.geekdo-images.com/y_8E6IhpFg5z-_9KHdQYYQ__square200/img/A083CCsLQKwZU7ngpW4gChtgECw=/200x200/filters:strip_icc()/pic7386321.jpg"
+        }
+      ],
+      "crowdfunding": [
+        {
+          "name": "Nemesis Legacy",
+          "backers": 35624,
+          "pct": 28265,
+          "platform": "Gamefound",
+          "ends": null,
+          "url": "https://gamefound.com/en/projects/awaken-realms/nemesis-legacy",
+          "bgg": "https://boardgamegeek.com/boardgame/465821/nemesis-legacy",
+          "img": "https://cf.geekdo-images.com/WhSUGyUwYoAZ3_DgMq-qVA__square200/img/quBbcRFtMJAhITBcylcPOFppOe0=/200x200/filters:strip_icc()/pic9439558.jpg"
+        },
+        {
+          "name": "DECKO: Pistachio",
+          "backers": 3758,
+          "pct": 954,
+          "platform": "Gamefound",
+          "ends": null,
+          "url": "https://gamefound.com/en/projects/gem-games/decko-pistachio-expansion-and-reprint",
+          "bgg": "https://boardgamegeek.com/boardgame/449146/decko",
+          "img": "https://cf.geekdo-images.com/2SSZomgqIgHr5GbDFCu5xg__square200/img/M3dKsKC-lEUXeGb-FUAIfRWMDYg=/200x200/filters:strip_icc()/pic9083318.png"
+        },
+        {
+          "name": "Pest - Guilds of Thokaia (Expansion and 2nd Edition)",
+          "backers": 2476,
+          "pct": 1734,
+          "platform": "Gamefound",
+          "ends": "2026-12-28",
+          "url": "https://gamefound.com/en/projects/archona-games/pest-reprint-expansion",
+          "bgg": null,
+          "img": null
+        },
+        {
+          "name": "Gudnak: Reprint & Guilds of Zarruhk Expansion",
+          "backers": 1986,
+          "pct": 1211,
+          "platform": "Gamefound",
+          "ends": null,
+          "url": "https://gamefound.com/en/projects/chaotic-great/gudnak-the-guilds-of-zarrukh-expansion",
+          "bgg": null,
+          "img": null
+        },
+        {
+          "name": "Space Universalis",
+          "backers": 1818,
+          "pct": 579,
+          "platform": "Gamefound",
+          "ends": null,
+          "url": "https://gamefound.com/en/projects/ludic-dragon-games/space-universalis",
+          "bgg": "https://boardgamegeek.com/boardgame/473644/space-universalis",
+          "img": "https://cf.geekdo-images.com/Q9QCQXm_VQi7Abd0_kGMgQ__square200/img/TlZQa0efGIMZnB-S7mHuD60p4MA=/200x200/filters:strip_icc()/pic9664483.jpg"
+        },
+        {
+          "name": "Burnout: A Ruthless Game About Surviving Work & Your Sanity",
+          "backers": 1717,
+          "pct": null,
+          "platform": "Gamefound",
+          "ends": "2027-01-15",
+          "url": "https://gamefound.com/en/projects/burnout-board-game/burnout",
+          "bgg": "https://boardgamegeek.com/boardgame/465727/burnout",
+          "img": null
+        },
+        {
+          "name": "AfrikaKorpse '41 and U-Boot Z",
+          "backers": 670,
+          "pct": 387,
+          "platform": "Gamefound",
+          "ends": null,
+          "url": "https://gamefound.com/en/projects/rayboxgames/afrikakorpse-41",
+          "bgg": null,
+          "img": null
+        },
+        {
+          "name": "Outlaws: The Curse of Sherwood Forest",
+          "backers": 477,
+          "pct": 790,
+          "platform": "Gamefound",
+          "ends": null,
+          "url": "https://gamefound.com/en/projects/black-site-studios/outlaws-the-curse-of-sherwood-forest",
+          "bgg": null,
+          "img": null
+        },
+        {
+          "name": "Era of Pioneers",
+          "backers": 331,
+          "pct": 593,
+          "platform": "Gamefound",
+          "ends": "2027-01-20",
+          "url": "https://gamefound.com/en/projects/steinbock-brettspiele/era-of-pioneers",
+          "bgg": "https://boardgamegeek.com/boardgame/439183/era-of-pioneers",
+          "img": "https://cf.geekdo-images.com/aqAOiP3-MZh5tmQMnI4HCA__square200/img/lQ95hBbMRJAoBM2QO65aeBcFH84=/200x200/filters:strip_icc()/pic8977335.png"
+        },
+        {
+          "name": "Biozero: Tokyo",
+          "backers": 230,
+          "pct": 850,
+          "platform": "Gamefound",
+          "ends": null,
+          "url": "https://gamefound.com/en/projects/giza-games/biozero-tokyo",
+          "bgg": "https://boardgamegeek.com/boardgame/483671/biozero-tokyo",
+          "img": "https://cf.geekdo-images.com/-8DXE5jVmW-D_8GXSwqXWA__square200/img/PzdTgCqmU0FcVPF81DvWP9Rrnpw=/200x200/filters:strip_icc()/pic9923303.jpg"
+        },
+        {
+          "name": "Ember: Obsidian Protocol-The Third Faction: Guardians of Freedom!",
+          "backers": 226,
+          "pct": 1808,
+          "platform": "Gamefound",
+          "ends": "2027-01-15",
+          "url": "https://gamefound.com/en/projects/queti-tectonics/emberobsidian-protocol-new-faction-guardian-of-freedom",
+          "bgg": null,
+          "img": null
+        },
+        {
+          "name": "Star Heroes - Eternium (4X TCG)",
+          "backers": 174,
+          "pct": 326,
+          "platform": "Gamefound",
+          "ends": null,
+          "url": "https://gamefound.com/en/projects/thespacecollective/starheroes",
+          "bgg": null,
+          "img": null
+        },
+        {
+          "name": "DVG - Warfighter Wild West",
+          "backers": 126,
+          "pct": 183,
+          "platform": "Kickstarter",
+          "ends": "2026-12-27",
+          "url": "https://www.kickstarter.com/projects/danverssengames/dvg-warfighter-wild-west",
+          "bgg": null,
+          "img": null
+        },
+        {
+          "name": "EAGLES OF FRANCE 1807, Winter Battles master box",
+          "backers": 68,
+          "pct": 834,
+          "platform": "Kickstarter",
+          "ends": "2027-01-21",
+          "url": "https://www.kickstarter.com/projects/napoleonconquests/eagles-of-france-1807-winter-battles-master-box",
+          "bgg": null,
+          "img": null
+        },
+        {
+          "name": "Kadavrexki | Les Cultes Impies",
+          "backers": 24,
+          "pct": 50,
+          "platform": "Kickstarter",
+          "ends": "2027-01-31",
+          "url": "https://www.kickstarter.com/projects/sfroment/kadavrexki-les-cultes-impies",
+          "bgg": "https://boardgamegeek.com/boardgame/486015/kadavrexki-les-cultes-impies",
+          "img": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "overall": [
+        {
+          "name": "7 Wonders",
+          "score": 8234,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": 2,
+          "bgg": "https://boardgamegeek.com/boardgame/68448/7-wonders",
+          "img": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__square200/img/OAOa83gHHv2eyNvWQBmBKcAQNIg=/200x200/filters:strip_icc()/pic7149798.jpg"
+        },
+        {
+          "name": "Ransom Notes",
+          "score": 7041,
+          "mentions": 3,
+          "sources": [
+            "r/boardgames",
+            "r/boardgamescirclejerk"
+          ],
+          "change": -1,
+          "bgg": "https://boardgamegeek.com/boardgame/349812/ransom-notes",
+          "img": "https://cf.geekdo-images.com/yggkhvDY23J0zVTNvgao3g__square200/img/oGVDx1SEB87qy3pJA6YvhwcyCtY=/200x200/filters:strip_icc()/pic6521910.jpg"
+        },
+        {
+          "name": "Splendor",
+          "score": 355,
+          "mentions": 2,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": 12,
+          "bgg": "https://boardgamegeek.com/boardgame/148228/splendor",
+          "img": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__square200/img/GwddOGnRbOKcppnaCyo-tC9yXIU=/200x200/filters:strip_icc()/pic8234167.png"
+        },
+        {
+          "name": "Doomlings",
+          "score": 272,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/324413/doomlings",
+          "img": "https://cf.geekdo-images.com/fF9na2opAcZQc4ydrMWJCA__square200/img/-HurZPAeja9xUFR3saYAUxRLA0c=/200x200/filters:strip_icc()/pic9882291.jpg"
+        },
+        {
+          "name": "Gloom",
+          "score": 272,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/12692/gloom",
+          "img": "https://cf.geekdo-images.com/jD7_Ir8gL_9AXC-wjnqjHg__square200/img/eCW0jnja8Gjp3V-4MNti-MY6Sr0=/200x200/filters:strip_icc()/pic2080481.jpg"
+        },
+        {
+          "name": "Risk",
+          "score": 272,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/181/risk",
+          "img": "https://cf.geekdo-images.com/Oem1TTtSgxOghRFCoyWRPw__square200/img/kXTn2lYixi69uhXQ8Kox5qy4hDM=/200x200/filters:strip_icc()/pic4916782.jpg"
+        },
+        {
+          "name": "Forbidden Bridge",
+          "score": 221,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/3945/forbidden-bridge",
+          "img": "https://cf.geekdo-images.com/VrIltdGnZyBhUCFfZUcRUg__square200/img/FyxNDaRbZJH5w6zK3GAHUGPriBk=/200x200/filters:strip_icc()/pic6844705.jpg"
+        },
+        {
+          "name": "Dune: Imperium",
+          "score": 217,
+          "mentions": 2,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": 4,
+          "bgg": "https://boardgamegeek.com/boardgame/316554/dune-imperium",
+          "img": "https://cf.geekdo-images.com/PhjygpWSo-0labGrPBMyyg__square200/img/XQE1cgfiOiXKN_jYpPpnxKPPXTI=/200x200/filters:strip_icc()/pic5666597.jpg"
+        },
+        {
+          "name": "Harmonies",
+          "score": 170,
+          "mentions": 3,
+          "sources": [
+            "r/boardgames",
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/414317/harmonies",
+          "img": "https://cf.geekdo-images.com/A_XP2_VN3ugyqPhezowB_w__square200/img/GzPfresEpaVrQdmh-T7Pv0yaiQc=/200x200/filters:strip_icc()/pic8026369.png"
+        },
+        {
+          "name": "Voidfall",
+          "score": 153,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/337627/voidfall",
+          "img": "https://cf.geekdo-images.com/hItZjdDTNuaCZ7fEztwcUQ__square200/img/DDdkWOb1a8aIwnrMg25R1JqdNTw=/200x200/filters:strip_icc()/pic6153324.jpg"
+        },
+        {
+          "name": "Kinfire Delve",
+          "score": 143,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/391795/kinfire-delve-vainglorys-grotto",
+          "img": "https://cf.geekdo-images.com/io5dPH2ImA5uqoLsO7K1GA__square200/img/G3oqCCakTS9bOecNdNWlO4VpISQ=/200x200/filters:strip_icc()/pic7570975.jpg"
+        },
+        {
+          "name": "Deckers",
+          "score": 138,
+          "mentions": 2,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/443306/deckers",
+          "img": "https://cf.geekdo-images.com/QIiMCGc9zpv_XKAI-zbqmQ__square200/img/-ilIXJsY93jP9mncnByWGQSGo3M=/200x200/filters:strip_icc()/pic8907989.jpg"
+        },
+        {
+          "name": "Enchanted Ivy",
+          "score": 98,
+          "mentions": 2,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/460716/enchanted-ivy",
+          "img": "https://cf.geekdo-images.com/rSd76sHCqhDswnWmkv-CoA__square200/img/puSn-zYm5jxaWLnRF0pvr3862hI=/200x200/filters:strip_icc()/pic9329057.jpg"
+        },
+        {
+          "name": "Steam Up: A Feast of Dim Sum",
+          "score": 95,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/307561/steam-up-a-feast-of-dim-sum",
+          "img": "https://cf.geekdo-images.com/Y4_BmMKtbr7P5tOaRYtJSQ__square200/img/PMRYSadvdoM8xrmbZ0kE5J5afvw=/200x200/filters:strip_icc()/pic5934281.jpg"
+        },
+        {
+          "name": "20 Strong",
+          "score": 88,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/373167/20-strong",
+          "img": "https://cf.geekdo-images.com/uqc7pY26x-oRqwHyx6iQVw__square200/img/GxqoM4csw_QsPcglCZCrKMwDtYA=/200x200/filters:strip_icc()/pic7858263.png"
+        }
+      ],
+      "solo": [
+        {
+          "name": "Voidfall",
+          "score": 153,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/337627/voidfall",
+          "img": "https://cf.geekdo-images.com/hItZjdDTNuaCZ7fEztwcUQ__square200/img/DDdkWOb1a8aIwnrMg25R1JqdNTw=/200x200/filters:strip_icc()/pic6153324.jpg"
+        },
+        {
+          "name": "Kinfire Delve",
+          "score": 143,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": -1,
+          "bgg": "https://boardgamegeek.com/boardgame/391795/kinfire-delve-vainglorys-grotto",
+          "img": "https://cf.geekdo-images.com/io5dPH2ImA5uqoLsO7K1GA__square200/img/G3oqCCakTS9bOecNdNWlO4VpISQ=/200x200/filters:strip_icc()/pic7570975.jpg"
+        },
+        {
+          "name": "Deckers",
+          "score": 138,
+          "mentions": 2,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": 9,
+          "bgg": "https://boardgamegeek.com/boardgame/443306/deckers",
+          "img": "https://cf.geekdo-images.com/QIiMCGc9zpv_XKAI-zbqmQ__square200/img/-ilIXJsY93jP9mncnByWGQSGo3M=/200x200/filters:strip_icc()/pic8907989.jpg"
+        },
+        {
+          "name": "Enchanted Ivy",
+          "score": 98,
+          "mentions": 2,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/460716/enchanted-ivy",
+          "img": "https://cf.geekdo-images.com/rSd76sHCqhDswnWmkv-CoA__square200/img/puSn-zYm5jxaWLnRF0pvr3862hI=/200x200/filters:strip_icc()/pic9329057.jpg"
+        },
+        {
+          "name": "20 Strong",
+          "score": 88,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": 0,
+          "bgg": "https://boardgamegeek.com/boardgame/373167/20-strong",
+          "img": "https://cf.geekdo-images.com/uqc7pY26x-oRqwHyx6iQVw__square200/img/GxqoM4csw_QsPcglCZCrKMwDtYA=/200x200/filters:strip_icc()/pic7858263.png"
+        },
+        {
+          "name": "Gloomhaven: Buttons & Bugs",
+          "score": 88,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/393672/gloomhaven-buttons-and-bugs",
+          "img": "https://cf.geekdo-images.com/Z6MMX39UEAZT3-f-DlnHsA__square200/img/-4IgwLO3OOQqlUZ9D5Dc83cF63M=/200x200/filters:strip_icc()/pic8114705.jpg"
+        },
+        {
+          "name": "Harmonies",
+          "score": 67,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/414317/harmonies",
+          "img": "https://cf.geekdo-images.com/A_XP2_VN3ugyqPhezowB_w__square200/img/GzPfresEpaVrQdmh-T7Pv0yaiQc=/200x200/filters:strip_icc()/pic8026369.png"
+        },
+        {
+          "name": "Nijar",
+          "score": 67,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": -1,
+          "bgg": "https://boardgamegeek.com/boardgame/455881/nijar",
+          "img": "https://cf.geekdo-images.com/4pLrKeNNGrKWdVzF2A-jUg__square200/img/UnwHeOM4cLjfsmsXJD5sxfoXsIc=/200x200/filters:strip_icc()/pic9150899.png"
+        },
+        {
+          "name": "Tiny Epic Galaxies",
+          "score": 40,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/163967/tiny-epic-galaxies",
+          "img": "https://cf.geekdo-images.com/c_87h8o0AOrfCO3hxMjjrA__square200/img/agIZRVZrHXMq9yQvCqX4GxkiL1c=/200x200/filters:strip_icc()/pic2349732.jpg"
+        },
+        {
+          "name": "Aeon's End",
+          "score": 20,
+          "mentions": 2,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": -1,
+          "bgg": "https://boardgamegeek.com/boardgame/191189/aeons-end",
+          "img": "https://cf.geekdo-images.com/d50LceHj6LIafa4S_qIsCg__square200/img/wsByP6Cv1JFD0ruRGksPD1xBrF4=/200x200/filters:strip_icc()/pic3189350.jpg"
+        },
+        {
+          "name": "Imperium: Classics",
+          "score": 18,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": 0,
+          "bgg": "https://boardgamegeek.com/boardgame/318184/imperium-classics",
+          "img": "https://cf.geekdo-images.com/MN0OvKejfrfwD6bupQHp4g__square200/img/0Nh58B0-AtVBgnejOt4HxLneKVM=/200x200/filters:strip_icc()/pic5623566.jpg"
+        },
+        {
+          "name": "Too Many Bones",
+          "score": 14,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": 3,
+          "bgg": "https://boardgamegeek.com/boardgame/192135/too-many-bones",
+          "img": "https://cf.geekdo-images.com/gfT_6H4P9wdNQQ2KMU9rHg__square200/img/lQMOzCaOJg0eEKPVpoTuQGhnTn4=/200x200/filters:strip_icc()/pic3037396.jpg"
+        },
+        {
+          "name": "The Elder Scrolls: Betrayal of the Second Era",
+          "score": 14,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/356080/the-elder-scrolls-betrayal-of-the-second-era",
+          "img": "https://cf.geekdo-images.com/1boSR6Gvi_melhbRhxdAUw__square200/img/yMXkgl7ZiClbRR2Gox5PGpNnBVI=/200x200/filters:strip_icc()/pic8332880.jpg"
+        },
+        {
+          "name": "Spirit Island",
+          "score": 14,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/162886/spirit-island",
+          "img": "https://cf.geekdo-images.com/kjCm4ZvPjIZxS-mYgSPy1g__square200/img/MSwBm5TdhKshhkC8UVeXi8_izTA=/200x200/filters:strip_icc()/pic7013651.jpg"
+        },
+        {
+          "name": "Paupers' Ladder",
+          "score": 14,
+          "mentions": 1,
+          "sources": [
+            "r/soloboardgaming"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/263938/paupers-ladder",
+          "img": "https://cf.geekdo-images.com/R1qYwwGHwizMcnyM-Ayseg__square200/img/2ahkMHeiM6b4HQvPtoeoiNS6754=/200x200/filters:strip_icc()/pic8204518.jpg"
+        }
+      ],
+      "party": [
+        {
+          "name": "Ransom Notes",
+          "score": 7041,
+          "mentions": 3,
+          "sources": [
+            "r/boardgames",
+            "r/boardgamescirclejerk"
+          ],
+          "change": 0,
+          "bgg": "https://boardgamegeek.com/boardgame/349812/ransom-notes",
+          "img": "https://cf.geekdo-images.com/yggkhvDY23J0zVTNvgao3g__square200/img/oGVDx1SEB87qy3pJA6YvhwcyCtY=/200x200/filters:strip_icc()/pic6521910.jpg"
+        },
+        {
+          "name": "Blockbuster",
+          "score": 38,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": 6,
+          "bgg": "https://boardgamegeek.com/boardgame/272438/blockbuster",
+          "img": "https://cf.geekdo-images.com/OixUz80u_9uHo2cax1hjIw__square200/img/Uvi-e3H9CuK2uTqkC-7nd5ZXgUI=/200x200/filters:strip_icc()/pic6348636.png"
+        },
+        {
+          "name": "Wavelength",
+          "score": 38,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": 4,
+          "bgg": "https://boardgamegeek.com/boardgame/262543/wavelength",
+          "img": "https://cf.geekdo-images.com/z4fbPdmJg_5yphJEvql4ZA__square200/img/ojwhvyvB8dMmyzHgEYj5_TxZQ0w=/200x200/filters:strip_icc()/pic4552862.png"
+        },
+        {
+          "name": "Magical Athlete",
+          "score": 38,
+          "mentions": 2,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/454103/magical-athlete",
+          "img": "https://cf.geekdo-images.com/1uW8t9AkuqOF0xjv_sXKgw__square200/img/OJ7OWTUqJnxvpyHLvwDsIDoDg38=/200x200/filters:strip_icc()/pic9106864.png"
+        },
+        {
+          "name": "Anomia",
+          "score": 38,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": 4,
+          "bgg": "https://boardgamegeek.com/boardgame/67877/anomia",
+          "img": "https://cf.geekdo-images.com/1gZRgquVpNQkykUEXjNwUA__square200/img/ubKqsQtg47QETLLrrjhodcRLlLQ=/200x200/filters:strip_icc()/pic9642079.jpg"
+        },
+        {
+          "name": "That's Not a Hat",
+          "score": 38,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": 4,
+          "bgg": "https://boardgamegeek.com/boardgame/375651/thats-not-a-hat",
+          "img": "https://cf.geekdo-images.com/y_8E6IhpFg5z-_9KHdQYYQ__square200/img/A083CCsLQKwZU7ngpW4gChtgECw=/200x200/filters:strip_icc()/pic7386321.jpg"
+        },
+        {
+          "name": "ito",
+          "score": 38,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/327778/ito",
+          "img": "https://cf.geekdo-images.com/CaGsrg17dVTXSP_7sjbm9w__square200/img/ApRw3jI-pxwGFPNA39Zc_mRVpOQ=/200x200/filters:strip_icc()/pic8381709.png"
+        },
+        {
+          "name": "Werewolf",
+          "score": 9,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": null,
+          "bgg": "https://boardgamegeek.com/boardgame/152241/ultimate-werewolf",
+          "img": "https://cf.geekdo-images.com/pbX50vKkFCUBsK8DolVq_w__square200/img/R3CxUTjhdJKGoThjOyM6KApZjCQ=/200x200/filters:strip_icc()/pic1878507.png"
+        },
+        {
+          "name": "Feed the Kraken",
+          "score": 5,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": -5,
+          "bgg": "https://boardgamegeek.com/boardgame/271601/feed-the-kraken",
+          "img": "https://cf.geekdo-images.com/1I9spdDMuRzgM4EVV6BRiQ__square200/img/pN6dmwatSu8yMu6LaKbhlyXCFlw=/200x200/filters:strip_icc()/pic8775698.jpg"
+        },
+        {
+          "name": "Secret Hitler",
+          "score": 5,
+          "mentions": 1,
+          "sources": [
+            "r/boardgames"
+          ],
+          "change": -4,
+          "bgg": "https://boardgamegeek.com/boardgame/188834/secret-hitler",
+          "img": "https://cf.geekdo-images.com/rAQ3hIXoH6xDcj41v9iqCg__square200/img/vLTZqn4iEucYM9Wifcln834wogA=/200x200/filters:strip_icc()/pic5164305.jpg"
         }
       ],
       "crowdfunding": [
